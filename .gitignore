@@ -1,0 +1,19 @@
+# Données lourdes et temporaires
+*.csv
+*.xlsx
+*.pbix
+*.zip
+*.pkl
+*.joblib
+
+# Checkpoints / cache
+.ipynb_checkpoints/
+__pycache__/
+
+# Environnements virtuels
+venv/
+.env/
+
+# Système
+.DS_Store
+Thumbs.db
